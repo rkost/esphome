@@ -1,0 +1,15 @@
+display:
+  - platform: digitus16
+    id: my_display
+    num_digits: 4
+    brightness: 8
+    fg_color:
+      red: 255
+      green: 180
+      blue: 0
+    bg_color:
+      red: 0
+      green: 0
+      blue: 5
+    lambda: |-
+      it.print("ESPH");
